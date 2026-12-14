@@ -21,7 +21,7 @@ comments: false
 
   <div class="profile-line">
     💼 <strong>Software Engineer @</strong>
-    <img src="../assets/img/timefold-logo-horizontal-positive.svg" alt="Timefold Logo" class="profile-logo" style="height: 1.4em;" />
+    <img src="../assets/img/aikido.png" alt="Aikido Logo" class="profile-logo" style="height: 1.4em;" />
   </div>
 
   <div class="profile-line">
@@ -44,8 +44,15 @@ Check my CV **[here](../assets/pdf/CV.pdf)**!
 
 ## Experience
 
+|**Software Engineer** ![Aikido_Logo](../assets/img/aikido.png "Aikido Logo"){: style="display:inline; height:30px"}|
+|**12/26 -** \| **Remote (Belgium)**|
+|Working on Zen, Aikido's open-source in-app firewall that detects and blocks attacks (SQL injection, command injection, path traversal) at runtime from inside the application.|
+
+---
+
+
 |**Software Engineer** ![Timefold_Logo](../assets/img/timefold-logo-horizontal-positive.svg "Timefold Logo"){: style="display:inline; height:30px"}|
-|**12/23 -** \| **Remote (Belgium)**|
+|**12/23 - 11/26** \| **Remote (Belgium)**|
 |Early engineer on the Platform team (second hire), built the platform from scratch for scheduling optimization workloads (e.g. employee shifts, vehicle routing).
 
 Designed and implemented core backend systems using Java and Quarkus.
